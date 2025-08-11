@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Your Name</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"></a>Raj Gupta</a>
+      <button id="navToggle3" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="mainNav3" class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:2rem 0;">
+    <h1>Contact</h1>
+    <p>If you want to receive messages, connect your form to a server or use a service (Formspree, Netlify Forms, etc.). For now this example uses a mailto link.</p>
+
+    <p>Email me at <a href="mailto:sampleemail.com">sampleemail.com</a></p>
+
+    <p>Or use this static contact form (won't send without a server):</p>
+    <form onsubmit="handleContact(event)">
+      <label>Name<br><input name="name" required></label><br><br>
+      <label>Email<br><input name="email" type="email" required></label><br><br>
+      <label>Message<br><textarea name="message" rows="5" required></textarea></label><br><br>
+      <button type="submit" class="btn">Send (example)</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year3"></span> Raj Gupta</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
